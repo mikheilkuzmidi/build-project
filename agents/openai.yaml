@@ -1,0 +1,6 @@
+interface:
+  display_name: "Build Project"
+  short_description: "Autonomous project build workflow"
+  default_prompt: "Use $build-project to take this idea or repository from intake through local verification."
+policy:
+  allow_implicit_invocation: false

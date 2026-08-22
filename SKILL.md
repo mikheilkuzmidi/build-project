@@ -1,6 +1,7 @@
 ---
 name: build-project
 description: Build or take over an application, website, or software project from a user idea through authoritative research, durable project records, implementation, testing, and local verification. Use only when explicitly invoked with $build-project for end-to-end project work; do not use for small isolated edits.
+license: MIT
 ---
 
 # Build Project

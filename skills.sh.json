@@ -1,0 +1,11 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Autonomous Project Development",
+      "description": "A controlled workflow for taking an idea or repository through research, implementation, and local verification.",
+      "skills": ["build-project"]
+    }
+  ]
+}

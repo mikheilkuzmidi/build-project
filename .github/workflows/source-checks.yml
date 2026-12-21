@@ -1,0 +1,21 @@
+name: Source checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - run: python3 -m json.tool skills.sh.json > /dev/null
+      - run: ruby -ryaml -e 'YAML.safe_load(File.read("agents/openai.yaml"))'
+      - run: test -s SKILL.md
